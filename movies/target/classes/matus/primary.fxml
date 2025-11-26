@@ -1,0 +1,38 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.scene.control.Label?>
+<?import javafx.scene.control.TableColumn?>
+<?import javafx.scene.control.TableView?>
+<?import javafx.scene.layout.BorderPane?>
+<?import javafx.scene.layout.HBox?>
+<?import javafx.scene.layout.VBox?>
+
+
+<BorderPane maxHeight="-Infinity" maxWidth="-Infinity" minHeight="-Infinity" minWidth="-Infinity" prefHeight="400.0" prefWidth="600.0" xmlns="http://javafx.com/javafx/25" xmlns:fx="http://javafx.com/fxml/1" fx:controller="matus.PrimaryController">
+   <center>
+      <HBox prefHeight="322.0" prefWidth="600.0" BorderPane.alignment="CENTER">
+         <children>
+            <TableView fx:id="tableMovie" onMouseClicked="#loadGenres" prefHeight="356.0" prefWidth="486.0">
+              <columns>
+                <TableColumn fx:id="titleCol" prefWidth="75.0" text="title" />
+                <TableColumn fx:id="lengthCol" prefWidth="75.0" text="length" />
+                  <TableColumn fx:id="yearCol" prefWidth="75.0" text="year" />
+                  <TableColumn fx:id="linkCol" prefWidth="75.0" text="link" />
+              </columns>
+            </TableView>
+            <TableView fx:id="tableGenre" prefHeight="356.0" prefWidth="172.0">
+              <columns>
+                <TableColumn fx:id="genreCol" prefWidth="150.0" text="genre" />
+              </columns>
+            </TableView>
+         </children>
+      </HBox>
+   </center>
+   <bottom>
+      <VBox alignment="CENTER_LEFT" prefHeight="44.0" prefWidth="600.0" BorderPane.alignment="CENTER">
+         <children>
+            <Label fx:id="genresCountLabel" text="Label" />
+         </children>
+      </VBox>
+   </bottom>
+</BorderPane>
